@@ -1,0 +1,681 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6",
+  "handoff_bytes": 30157,
+  "handoff_sha256": "050191b7ca9f8318bd06a03e7e90cad8fc202bb25b18d78b897f013470acd25e",
+  "checked_at": "2026-11-30T10:39:46.933221+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\selection.json",
+      "bytes": 8401,
+      "sha256": "8b785355df53a74319491dbcd8a74ea3ab2259dd60f755e45cb62c360352427e",
+      "claimed": "8b785355df53a74319491dbcd8a74ea3ab2259dd60f755e45cb62c360352427e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.10d",
+      "bytes": 696384,
+      "sha256": "4970b2c51c48cfdcf3bd0ea489c8baadd0184edb1e344591ff8dd149dc177ffe",
+      "claimed": "4970b2c51c48cfdcf3bd0ea489c8baadd0184edb1e344591ff8dd149dc177ffe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.sdfb",
+      "bytes": 344512,
+      "sha256": "666db476fa55f045bcf15544ec3f174e656f7423c39a2766b6f6d93d8b93a5f5",
+      "claimed": "666db476fa55f045bcf15544ec3f174e656f7423c39a2766b6f6d93d8b93a5f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.hmc",
+      "bytes": 19539173,
+      "sha256": "76b4bd339304626ca7775d2a776b04f2343c1bc1062dd587ace7fa7e034f4c96",
+      "claimed": "76b4bd339304626ca7775d2a776b04f2343c1bc1062dd587ace7fa7e034f4c96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\element.q42",
+      "bytes": 119523,
+      "sha256": "5f98aa5959fd1a6c53e42d1da56458aaa2b7cac0d887ba40a92c531e93f54226",
+      "claimed": "5f98aa5959fd1a6c53e42d1da56458aaa2b7cac0d887ba40a92c531e93f54226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.q42",
+      "bytes": 119523,
+      "sha256": "3efd685f38e872478e0cc5b65e6500612a443e4603538cbb1609c8e0f0bdeb9b",
+      "claimed": "3efd685f38e872478e0cc5b65e6500612a443e4603538cbb1609c8e0f0bdeb9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 361992,
+      "sha256": "dbac2dd36f50b806f1eb020200fc0d9da0999c687e13b1527c0b7e3af76941c3",
+      "claimed": "dbac2dd36f50b806f1eb020200fc0d9da0999c687e13b1527c0b7e3af76941c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 250930,
+      "sha256": "fb6db9a5c24cd11a4693b71c99faae390ff40338aa2e1325f403c04788851aee",
+      "claimed": "fb6db9a5c24cd11a4693b71c99faae390ff40338aa2e1325f403c04788851aee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 375077,
+      "sha256": "6b88cc519545db964605f40e0af90be52b0b66b790f899515006ac3af0d392c6",
+      "claimed": "6b88cc519545db964605f40e0af90be52b0b66b790f899515006ac3af0d392c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.hmc",
+      "bytes": 19539173,
+      "sha256": "76b4bd339304626ca7775d2a776b04f2343c1bc1062dd587ace7fa7e034f4c96",
+      "claimed": "76b4bd339304626ca7775d2a776b04f2343c1bc1062dd587ace7fa7e034f4c96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-cut-audit.json",
+      "bytes": 12839,
+      "sha256": "d07f73f8fc16cd474c5e86b23c079e53db2c080c9e212bc0aa0f72cce25aed4b",
+      "claimed": "d07f73f8fc16cd474c5e86b23c079e53db2c080c9e212bc0aa0f72cce25aed4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\source-registration-and-field-connectivity.json",
+      "bytes": 8217,
+      "sha256": "e1a0883c79246aaa71f17ccbfd5217eff91c016dd4b98c497f1d0e7c53e4c957",
+      "claimed": "e1a0883c79246aaa71f17ccbfd5217eff91c016dd4b98c497f1d0e7c53e4c957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-final-dag-verification.json",
+      "bytes": 1957,
+      "sha256": "da6ecd913b4f26eb61ed4263fa32dd788fd45127a16f28706086fe687d8d1f4a",
+      "claimed": "da6ecd913b4f26eb61ed4263fa32dd788fd45127a16f28706086fe687d8d1f4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\master-release-index-verification.json",
+      "bytes": 4120,
+      "sha256": "7c0c5401d717ba5a213cefa168aee3f755038734a3ff7bf1eb38c0ce8599610d",
+      "claimed": "7c0c5401d717ba5a213cefa168aee3f755038734a3ff7bf1eb38c0ce8599610d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\qualified-native-sections.json",
+      "bytes": 4641,
+      "sha256": "52b06359f87a53f0b39638eb183e9de5ec5530018c20cf120e9931efc70eb530",
+      "claimed": "52b06359f87a53f0b39638eb183e9de5ec5530018c20cf120e9931efc70eb530"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-physical-centroid-replay.json",
+      "bytes": 2439,
+      "sha256": "152012b5f4c4b79b1b4b7e6d75962ed6862517ee4a1468d07d65edd12b91ad0e",
+      "claimed": "152012b5f4c4b79b1b4b7e6d75962ed6862517ee4a1468d07d65edd12b91ad0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-component-precommit.json",
+      "bytes": 948,
+      "sha256": "4a10f1d6189955138bc6fc37d9e3ed7698feb52646adfee67d92915ce2b7d830",
+      "claimed": "4a10f1d6189955138bc6fc37d9e3ed7698feb52646adfee67d92915ce2b7d830"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-84-dispatch\\ATLAS-RELEASE-dag-input.json",
+      "bytes": 219041,
+      "sha256": "f0dc8efa2290bce49357b27ea82065b4df94c1976f0183262003bfcb81978cff",
+      "claimed": "f0dc8efa2290bce49357b27ea82065b4df94c1976f0183262003bfcb81978cff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\physical-upstream-dag-readback.json",
+      "bytes": 260823,
+      "sha256": "618f60dd873b1d64e3185993e054a47295dde8e665963b2c5cbc844897b5e288",
+      "claimed": "618f60dd873b1d64e3185993e054a47295dde8e665963b2c5cbc844897b5e288"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\member-verification.json",
+      "bytes": 7437,
+      "sha256": "05b6b2a4035c0abc516a3ab1265c8fbffe965d6cb8df91d8a9db836423460218",
+      "claimed": "05b6b2a4035c0abc516a3ab1265c8fbffe965d6cb8df91d8a9db836423460218"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\native-rig-q42-parity.json",
+      "bytes": 1934,
+      "sha256": "d68981020fceb26bf04bd39e3bf923c30f05c48473736128209bdbc503503cef",
+      "claimed": "d68981020fceb26bf04bd39e3bf923c30f05c48473736128209bdbc503503cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\native-model-validation.json",
+      "bytes": 5737,
+      "sha256": "6816b24109d8f6d2849a16a253b0009e4ee0a5a34831161ece770308f75a4515",
+      "claimed": "6816b24109d8f6d2849a16a253b0009e4ee0a5a34831161ece770308f75a4515"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\verify.log",
+      "bytes": 2867,
+      "sha256": "ace930a86a05ff6d75276fff45f07b18a444bddb97dab08765a17c3019173138",
+      "claimed": "ace930a86a05ff6d75276fff45f07b18a444bddb97dab08765a17c3019173138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\preview\\review-receipt.json",
+      "bytes": 3931,
+      "sha256": "92f07513b55061e52b610b382184668f898fce54cb7b7535c1cd79abeca8e41b",
+      "claimed": "92f07513b55061e52b610b382184668f898fce54cb7b7535c1cd79abeca8e41b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\ontology-verification.json",
+      "bytes": 2168,
+      "sha256": "b3344bc48ace8fc9b41a7505e69fb8f453f056c7d7164c3f984c86b3fe59e821",
+      "claimed": "b3344bc48ace8fc9b41a7505e69fb8f453f056c7d7164c3f984c86b3fe59e821"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\cranial-section-source.10d",
+      "bytes": 553088,
+      "sha256": "39abebae23cffcb658f8e1f74392b3fb0c0c51a9831a11f36b8e695150f968f7",
+      "claimed": "39abebae23cffcb658f8e1f74392b3fb0c0c51a9831a11f36b8e695150f968f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\cranial.sdfb",
+      "bytes": 344512,
+      "sha256": "666db476fa55f045bcf15544ec3f174e656f7423c39a2766b6f6d93d8b93a5f5",
+      "claimed": "666db476fa55f045bcf15544ec3f174e656f7423c39a2766b6f6d93d8b93a5f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\cranial.vibe",
+      "bytes": 179748,
+      "sha256": "d810684e2dc5ebbe9db01890f8939b7e8d471bef32dcfd4bf07f7b9672846d83",
+      "claimed": "d810684e2dc5ebbe9db01890f8939b7e8d471bef32dcfd4bf07f7b9672846d83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\thoracic-section-source.10d",
+      "bytes": 553088,
+      "sha256": "084b6dab8a9abcd12fd224ede76e6023b4b88b866d9a615618211dbad3e70fab",
+      "claimed": "084b6dab8a9abcd12fd224ede76e6023b4b88b866d9a615618211dbad3e70fab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\thoracic.sdfb",
+      "bytes": 344512,
+      "sha256": "f321d3ca0f4fbfa25a4e344376d01403f7056913a1d3df72a4a2ce03294136fc",
+      "claimed": "f321d3ca0f4fbfa25a4e344376d01403f7056913a1d3df72a4a2ce03294136fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\thoracic.vibe",
+      "bytes": 177374,
+      "sha256": "d851fa8c1e2bb5bb4c506bd2d4379255e241e2b260ea3e38387a9a8826852223",
+      "claimed": "d851fa8c1e2bb5bb4c506bd2d4379255e241e2b260ea3e38387a9a8826852223"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\pelvic-section-source.10d",
+      "bytes": 528896,
+      "sha256": "3a76be1d877eded227f2c604b8c9cfdafa8101414defae067ac8d6f0904cdda3",
+      "claimed": "3a76be1d877eded227f2c604b8c9cfdafa8101414defae067ac8d6f0904cdda3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\pelvic.sdfb",
+      "bytes": 320320,
+      "sha256": "677b3ca634dfd22faffcf0a11060de9212474dfe439dfacc1eef9e8bc7a6e719",
+      "claimed": "677b3ca634dfd22faffcf0a11060de9212474dfe439dfacc1eef9e8bc7a6e719"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\pelvic.vibe",
+      "bytes": 177434,
+      "sha256": "a0dafbaf19b377b979fc3860629f264befb57380cabd97aa1808da5936088763",
+      "claimed": "a0dafbaf19b377b979fc3860629f264befb57380cabd97aa1808da5936088763"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\neutral-section-source.10d",
+      "bytes": 455168,
+      "sha256": "cd111edb4ce7f3a40a690e55b7ef551c82fd3ec39320f146b188ef4ca3795167",
+      "claimed": "cd111edb4ce7f3a40a690e55b7ef551c82fd3ec39320f146b188ef4ca3795167"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\neutral.sdfb",
+      "bytes": 246592,
+      "sha256": "81b464444e882f3ce581802c50b0f336a1aaf88741293447cfaf073e55d412d2",
+      "claimed": "81b464444e882f3ce581802c50b0f336a1aaf88741293447cfaf073e55d412d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\neutral.vibe",
+      "bytes": 177361,
+      "sha256": "7896c987acc2e1ff63862fe5fa72a67d980684fd52f440232aa5ce28b59ed3b1",
+      "claimed": "7896c987acc2e1ff63862fe5fa72a67d980684fd52f440232aa5ce28b59ed3b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\native-cuts.vibe",
+      "bytes": 1786,
+      "sha256": "14f1dc4ca5d21910e99371e44ae126ef30f97fa10d654a31268ee3364a759e84",
+      "claimed": "14f1dc4ca5d21910e99371e44ae126ef30f97fa10d654a31268ee3364a759e84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\sections\\midsagittal-master-atlas-datum-oblique-cranial.json",
+      "bytes": 1329,
+      "sha256": "1861b2377a09361b003e73e63b98ac03aae43e973b29c8d5783eea4893eb323b",
+      "claimed": "1861b2377a09361b003e73e63b98ac03aae43e973b29c8d5783eea4893eb323b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\sections\\coronal-master-coelomic-envelope-oblique-thoracic.json",
+      "bytes": 1345,
+      "sha256": "5c67bc1b654c0a2ab079a77c8d7344cc69e0a7c6b0a5c83f05cca3c1d9c85989",
+      "claimed": "5c67bc1b654c0a2ab079a77c8d7344cc69e0a7c6b0a5c83f05cca3c1d9c85989"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\sections\\axial-master-pelvic-thoracic-gate.json",
+      "bytes": 1301,
+      "sha256": "33db440185533fa4b42b4e9fc5223b77e9fbcb24b3bbef8631e039c04ddf5571",
+      "claimed": "33db440185533fa4b42b4e9fc5223b77e9fbcb24b3bbef8631e039c04ddf5571"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\diagnostics\\exact\\midsagittal-master-atlas-datum.json",
+      "bytes": 1285,
+      "sha256": "2326949dd79caf4d6a5e15084591793f1a33adbf12bbedbb1754f6937cb5ece7",
+      "claimed": "2326949dd79caf4d6a5e15084591793f1a33adbf12bbedbb1754f6937cb5ece7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\diagnostics\\exact\\coronal-master-coelomic-envelope.json",
+      "bytes": 1285,
+      "sha256": "cf01d53e5bd529054f836a4511129050d19e5ac4bf3b75245f3bbb96aac41dea",
+      "claimed": "cf01d53e5bd529054f836a4511129050d19e5ac4bf3b75245f3bbb96aac41dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\element.n3",
+      "bytes": 342805,
+      "sha256": "3a5b3cce686d457a3c9e0eb40ae232cd7020d68f92b8b7ee9ba1de14e8a7f454",
+      "claimed": "3a5b3cce686d457a3c9e0eb40ae232cd7020d68f92b8b7ee9ba1de14e8a7f454"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\element.shacl.ttl",
+      "bytes": 699,
+      "sha256": "2b979f24fa38f2b9bfefb17cd874df91649e4a19be60307e9041e083ffce4f22",
+      "claimed": "2b979f24fa38f2b9bfefb17cd874df91649e4a19be60307e9041e083ffce4f22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\element.shex",
+      "bytes": 384,
+      "sha256": "07c85f6c748b1f1d3383f81fe2b1eeea3b0c120065d8dd13de0540d306357ef9",
+      "claimed": "07c85f6c748b1f1d3383f81fe2b1eeea3b0c120065d8dd13de0540d306357ef9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authorship.n3",
+      "bytes": 909,
+      "sha256": "5e03f134baa6f358d5927365d13ff00502bedb8bc79580e86f1dc398007dd8b2",
+      "claimed": "5e03f134baa6f358d5927365d13ff00502bedb8bc79580e86f1dc398007dd8b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\element.q42",
+      "bytes": 119523,
+      "sha256": "5f98aa5959fd1a6c53e42d1da56458aaa2b7cac0d887ba40a92c531e93f54226",
+      "claimed": "5f98aa5959fd1a6c53e42d1da56458aaa2b7cac0d887ba40a92c531e93f54226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.q42",
+      "bytes": 119523,
+      "sha256": "3efd685f38e872478e0cc5b65e6500612a443e4603538cbb1609c8e0f0bdeb9b",
+      "claimed": "3efd685f38e872478e0cc5b65e6500612a443e4603538cbb1609c8e0f0bdeb9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 742,
+      "sha256": "5bdfcb7095f10e469fd023b9f740f1a529128c5aad97b948c0820e4935ddb6d9",
+      "claimed": "5bdfcb7095f10e469fd023b9f740f1a529128c5aad97b948c0820e4935ddb6d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\species.md",
+      "bytes": 2032,
+      "sha256": "fcdffd173a8f82731963a31570937511d51bcd774d72fdb1ec64c6f79f4bd6f1",
+      "claimed": "fcdffd173a8f82731963a31570937511d51bcd774d72fdb1ec64c6f79f4bd6f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\ontology-verification.json",
+      "bytes": 2168,
+      "sha256": "b3344bc48ace8fc9b41a7505e69fb8f453f056c7d7164c3f984c86b3fe59e821",
+      "claimed": "b3344bc48ace8fc9b41a7505e69fb8f453f056c7d7164c3f984c86b3fe59e821"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\native-cut-audit.json",
+      "bytes": 12839,
+      "sha256": "d07f73f8fc16cd474c5e86b23c079e53db2c080c9e212bc0aa0f72cce25aed4b",
+      "claimed": "d07f73f8fc16cd474c5e86b23c079e53db2c080c9e212bc0aa0f72cce25aed4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\source-registration-and-field-connectivity.json",
+      "bytes": 8217,
+      "sha256": "e1a0883c79246aaa71f17ccbfd5217eff91c016dd4b98c497f1d0e7c53e4c957",
+      "claimed": "e1a0883c79246aaa71f17ccbfd5217eff91c016dd4b98c497f1d0e7c53e4c957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\native-final-dag-verification.json",
+      "bytes": 1957,
+      "sha256": "da6ecd913b4f26eb61ed4263fa32dd788fd45127a16f28706086fe687d8d1f4a",
+      "claimed": "da6ecd913b4f26eb61ed4263fa32dd788fd45127a16f28706086fe687d8d1f4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\master-release-index-verification.json",
+      "bytes": 4120,
+      "sha256": "7c0c5401d717ba5a213cefa168aee3f755038734a3ff7bf1eb38c0ce8599610d",
+      "claimed": "7c0c5401d717ba5a213cefa168aee3f755038734a3ff7bf1eb38c0ce8599610d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\qualified-native-sections.json",
+      "bytes": 4641,
+      "sha256": "52b06359f87a53f0b39638eb183e9de5ec5530018c20cf120e9931efc70eb530",
+      "claimed": "52b06359f87a53f0b39638eb183e9de5ec5530018c20cf120e9931efc70eb530"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\native-physical-centroid-replay.json",
+      "bytes": 2439,
+      "sha256": "152012b5f4c4b79b1b4b7e6d75962ed6862517ee4a1468d07d65edd12b91ad0e",
+      "claimed": "152012b5f4c4b79b1b4b7e6d75962ed6862517ee4a1468d07d65edd12b91ad0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\native-component-precommit.json",
+      "bytes": 948,
+      "sha256": "4a10f1d6189955138bc6fc37d9e3ed7698feb52646adfee67d92915ce2b7d830",
+      "claimed": "4a10f1d6189955138bc6fc37d9e3ed7698feb52646adfee67d92915ce2b7d830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\ATLAS-RELEASE-dag-input.json",
+      "bytes": 219041,
+      "sha256": "f0dc8efa2290bce49357b27ea82065b4df94c1976f0183262003bfcb81978cff",
+      "claimed": "f0dc8efa2290bce49357b27ea82065b4df94c1976f0183262003bfcb81978cff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\verification\\physical-upstream-dag-readback.json",
+      "bytes": 260823,
+      "sha256": "618f60dd873b1d64e3185993e054a47295dde8e665963b2c5cbc844897b5e288",
+      "claimed": "618f60dd873b1d64e3185993e054a47295dde8e665963b2c5cbc844897b5e288"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\author.py",
+      "bytes": 55409,
+      "sha256": "ddb9797b5e8570450e899e9c7b80ba5786985f9f30a47ed5e5c66cff686c44b8",
+      "claimed": "ddb9797b5e8570450e899e9c7b80ba5786985f9f30a47ed5e5c66cff686c44b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\precommit.py",
+      "bytes": 1520,
+      "sha256": "64492d19e6ab7b353b370ff5493ff06f5d83269fdf6a1c3862a7becf90bbd904",
+      "claimed": "64492d19e6ab7b353b370ff5493ff06f5d83269fdf6a1c3862a7becf90bbd904"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\crossings.py",
+      "bytes": 2421,
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198",
+      "claimed": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\geometry_review.py",
+      "bytes": 2527,
+      "sha256": "10d7abcc31cc59b2ec77f37350e0df7e2aada60f701571bd869240290bc69f6d",
+      "claimed": "10d7abcc31cc59b2ec77f37350e0df7e2aada60f701571bd869240290bc69f6d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\qualify.py",
+      "bytes": 1780,
+      "sha256": "127a733e6e9fffd065ec2ca83551db6c5b66d5237ea3954e1d25bb5ad439025e",
+      "claimed": "127a733e6e9fffd065ec2ca83551db6c5b66d5237ea3954e1d25bb5ad439025e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\finalize.py",
+      "bytes": 12335,
+      "sha256": "bc0234e95587209127cb5c22afad67b6ac334634f29d90addf196bb7d2ab82dd",
+      "claimed": "bc0234e95587209127cb5c22afad67b6ac334634f29d90addf196bb7d2ab82dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\authoring\\upstream_readback.py",
+      "bytes": 1962,
+      "sha256": "e5fe79a12d864c2bed10977842817ea3bf70d2c962ae6a31b9524d43b2ded52b",
+      "claimed": "e5fe79a12d864c2bed10977842817ea3bf70d2c962ae6a31b9524d43b2ded52b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\axial-master-pelvic-thoracic-gate.10d",
+      "bytes": 84480,
+      "sha256": "266f617181d6e90d48a8c3bb34a076ed02330fb489fd61797e57517cf29e89cd",
+      "claimed": "266f617181d6e90d48a8c3bb34a076ed02330fb489fd61797e57517cf29e89cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\coronal-master-coelomic-envelope-oblique-thoracic.10d",
+      "bytes": 189888,
+      "sha256": "0a2ada0bc896d161ec5331a709b30ea55ecd1b5998f7807e16377bc47b9d4ad3",
+      "claimed": "0a2ada0bc896d161ec5331a709b30ea55ecd1b5998f7807e16377bc47b9d4ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\midsagittal-master-atlas-datum-oblique-cranial.10d",
+      "bytes": 177536,
+      "sha256": "878af0d6bc59bec929c9d37783bc3c25a64fde61062485be68a6c7b33e8418ad",
+      "claimed": "878af0d6bc59bec929c9d37783bc3c25a64fde61062485be68a6c7b33e8418ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\axial-master-pelvic-thoracic-gate\\front-view-assumed.png",
+      "bytes": 304900,
+      "sha256": "bdf9d1ae0ce698c26c6fe3d4a994a6002565a784254e4292ed5d1f74fdef42e2",
+      "claimed": "bdf9d1ae0ce698c26c6fe3d4a994a6002565a784254e4292ed5d1f74fdef42e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\axial-master-pelvic-thoracic-gate\\side-view-assumed.png",
+      "bytes": 238629,
+      "sha256": "d05750cb99c70d9e28c3b151fce5624602c08fe53ce99b89b22f4c64a422abda",
+      "claimed": "d05750cb99c70d9e28c3b151fce5624602c08fe53ce99b89b22f4c64a422abda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\axial-master-pelvic-thoracic-gate\\three-quarter-view-assumed.png",
+      "bytes": 357128,
+      "sha256": "167fd519a793137125b2054f3d5a98ea14956cc82df4fefdf437a0aeddb55e73",
+      "claimed": "167fd519a793137125b2054f3d5a98ea14956cc82df4fefdf437a0aeddb55e73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\coronal-master-coelomic-envelope-oblique-thoracic\\front-view-assumed.png",
+      "bytes": 337037,
+      "sha256": "7a86b57892f5155427b3177263c202da6e50c79f7829c0e9db598265951745a9",
+      "claimed": "7a86b57892f5155427b3177263c202da6e50c79f7829c0e9db598265951745a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\coronal-master-coelomic-envelope-oblique-thoracic\\side-view-assumed.png",
+      "bytes": 261715,
+      "sha256": "83a9082002d7535b1a61053d2353a388b115e97f3fe1e7f47595915bba8d0cf8",
+      "claimed": "83a9082002d7535b1a61053d2353a388b115e97f3fe1e7f47595915bba8d0cf8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\coronal-master-coelomic-envelope-oblique-thoracic\\three-quarter-view-assumed.png",
+      "bytes": 343314,
+      "sha256": "0ddd0b31d020925a0a620aaf955704d834e4b329af4072dff8421d4dc70c3ab8",
+      "claimed": "0ddd0b31d020925a0a620aaf955704d834e4b329af4072dff8421d4dc70c3ab8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\midsagittal-master-atlas-datum-oblique-cranial\\front-view-assumed.png",
+      "bytes": 327582,
+      "sha256": "c5e3df07a025dbac872c73684ae889f9768fcae2003b8e29f62fcc3047b2c88f",
+      "claimed": "c5e3df07a025dbac872c73684ae889f9768fcae2003b8e29f62fcc3047b2c88f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\midsagittal-master-atlas-datum-oblique-cranial\\side-view-assumed.png",
+      "bytes": 239388,
+      "sha256": "abf105d758a037e444ae72a7afd574e635f98e6dc5fd34230934b5b03ca18f05",
+      "claimed": "abf105d758a037e444ae72a7afd574e635f98e6dc5fd34230934b5b03ca18f05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\export\\supplementary\\open\\midsagittal-master-atlas-datum-oblique-cranial\\three-quarter-view-assumed.png",
+      "bytes": 351854,
+      "sha256": "a672480ddb429212eba283202651e5b01a96352df6f447c20d104a047fd1723b",
+      "claimed": "a672480ddb429212eba283202651e5b01a96352df6f447c20d104a047fd1723b"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-cuts\\sections.hmc",
+      "bytes": 2147647,
+      "sha256": "a1772426c55fdee241663b5c5156306129d2b27c6758ce720e68b442ef6c8802"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\open-section-views\\open-section-views.hmc",
+      "bytes": 658496,
+      "sha256": "6fba8097a848b9492275c5c6b830cbdf059e76ce345000cf57612aa47c84d2b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-cranial\\cranial.hmc",
+      "bytes": 2009932,
+      "sha256": "4cc633763a750447a1d6d700f71c3279e284d4a3e6a1cccbb1247f8e2bde06e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-neutral\\neutral.hmc",
+      "bytes": 902727,
+      "sha256": "84920025fd7dbb9b7120cb1b8af10f8f4dfd796d87bd77defb9e5df3d0d02e40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-pelvic\\pelvic.hmc",
+      "bytes": 1050177,
+      "sha256": "03eb54978714159182f9fbadc05293d01cf956bf11f16f5bc60bc2ac368066c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-thoracic-full56\\thoracic.hmc",
+      "bytes": 1099328,
+      "sha256": "329aa77c5be18b3c57d1a3ddd98fb3e391610d428fbe8fd817adb296f6e5309d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\dag-native\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.10d",
+      "bytes": 696384,
+      "sha256": "4970b2c51c48cfdcf3bd0ea489c8baadd0184edb1e344591ff8dd149dc177ffe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-thoracic-full56\\export\\thoracic-section-source.10d",
+      "bytes": 553088,
+      "sha256": "084b6dab8a9abcd12fd224ede76e6023b4b88b866d9a615618211dbad3e70fab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-pelvic\\export\\pelvic-section-source.10d",
+      "bytes": 528896,
+      "sha256": "3a76be1d877eded227f2c604b8c9cfdafa8101414defae067ac8d6f0904cdda3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-neutral\\export\\neutral-section-source.10d",
+      "bytes": 455168,
+      "sha256": "cd111edb4ce7f3a40a690e55b7ef551c82fd3ec39320f146b188ef4ca3795167"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-cranial\\export\\cranial-section-source.10d",
+      "bytes": 553088,
+      "sha256": "39abebae23cffcb658f8e1f74392b3fb0c0c51a9831a11f36b8e695150f968f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\seal-cranial\\export\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.10d",
+      "bytes": 557504,
+      "sha256": "b51b7ff089108ae51c46eab60005f9c54e0ec1c7abab5c2c5fbbcd54713b1ee0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\open-section-views\\export\\axial-master-pelvic-thoracic-gate.10d",
+      "bytes": 84480,
+      "sha256": "266f617181d6e90d48a8c3bb34a076ed02330fb489fd61797e57517cf29e89cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\open-section-views\\export\\coronal-master-coelomic-envelope-oblique-thoracic.10d",
+      "bytes": 189888,
+      "sha256": "0a2ada0bc896d161ec5331a709b30ea55ecd1b5998f7807e16377bc47b9d4ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\open-section-views\\export\\midsagittal-master-atlas-datum-oblique-cranial.10d",
+      "bytes": 177536,
+      "sha256": "878af0d6bc59bec929c9d37783bc3c25a64fde61062485be68a6c7b33e8418ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\cranial-section-source.10d",
+      "bytes": 553088,
+      "sha256": "39abebae23cffcb658f8e1f74392b3fb0c0c51a9831a11f36b8e695150f968f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\neutral-section-source.10d",
+      "bytes": 455168,
+      "sha256": "cd111edb4ce7f3a40a690e55b7ef551c82fd3ec39320f146b188ef4ca3795167"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\pelvic-section-source.10d",
+      "bytes": 528896,
+      "sha256": "3a76be1d877eded227f2c604b8c9cfdafa8101414defae067ac8d6f0904cdda3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\thoracic-section-source.10d",
+      "bytes": 553088,
+      "sha256": "084b6dab8a9abcd12fd224ede76e6023b4b88b866d9a615618211dbad3e70fab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.10d",
+      "bytes": 696384,
+      "sha256": "4970b2c51c48cfdcf3bd0ea489c8baadd0184edb1e344591ff8dd149dc177ffe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\supplementary\\open\\axial-master-pelvic-thoracic-gate.10d",
+      "bytes": 84480,
+      "sha256": "266f617181d6e90d48a8c3bb34a076ed02330fb489fd61797e57517cf29e89cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\supplementary\\open\\coronal-master-coelomic-envelope-oblique-thoracic.10d",
+      "bytes": 189888,
+      "sha256": "0a2ada0bc896d161ec5331a709b30ea55ecd1b5998f7807e16377bc47b9d4ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\supplementary\\open\\midsagittal-master-atlas-datum-oblique-cranial.10d",
+      "bytes": 177536,
+      "sha256": "878af0d6bc59bec929c9d37783bc3c25a64fde61062485be68a6c7b33e8418ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\element.q42",
+      "bytes": 119523,
+      "sha256": "5f98aa5959fd1a6c53e42d1da56458aaa2b7cac0d887ba40a92c531e93f54226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2.q42",
+      "bytes": 119523,
+      "sha256": "3efd685f38e872478e0cc5b65e6500612a443e4603538cbb1609c8e0f0bdeb9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\supervisor\\independent-midsagittal-master-atlas-datum-oblique-cranial.json",
+      "bytes": 575,
+      "sha256": "45ee51c459c69a9dc3034b3bc7fe95ec445aba50653f2a43e94eb90633cec757"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\supervisor\\independent-midsagittal-master-atlas-datum.json",
+      "bytes": 903,
+      "sha256": "67b6a720387ec3707edb4d2c712b4c5be1bfabd750ce60c0aa22666f05c27cb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-cuts\\export\\sections\\midsagittal-master-atlas-datum-oblique-cranial.json",
+      "bytes": 1329,
+      "sha256": "1861b2377a09361b003e73e63b98ac03aae43e973b29c8d5783eea4893eb323b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-cuts\\export\\diagnostics\\exact\\midsagittal-master-atlas-datum.json",
+      "bytes": 1285,
+      "sha256": "2326949dd79caf4d6a5e15084591793f1a33adbf12bbedbb1754f6937cb5ece7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\sections\\midsagittal-master-atlas-datum-oblique-cranial.json",
+      "bytes": 1329,
+      "sha256": "1861b2377a09361b003e73e63b98ac03aae43e973b29c8d5783eea4893eb323b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\diagnostics\\exact\\midsagittal-master-atlas-datum.json",
+      "bytes": 1285,
+      "sha256": "2326949dd79caf4d6a5e15084591793f1a33adbf12bbedbb1754f6937cb5ece7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\supervisor\\independent-coronal-master-coelomic-envelope-oblique-thoracic.json",
+      "bytes": 579,
+      "sha256": "7369845fbf19962d0c8f642d3fd9a96c7d969f3e19702f59dbc8f6564931698a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\supervisor\\independent-coronal-master-coelomic-envelope.json",
+      "bytes": 1044,
+      "sha256": "2fe051a022676c0a13b7b2b83a5f8ca6abb19e35f01f4021da1c207bdc230f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-cuts\\export\\sections\\coronal-master-coelomic-envelope-oblique-thoracic.json",
+      "bytes": 1345,
+      "sha256": "5c67bc1b654c0a2ab079a77c8d7344cc69e0a7c6b0a5c83f05cca3c1d9c85989"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\native-cuts\\export\\diagnostics\\exact\\coronal-master-coelomic-envelope.json",
+      "bytes": 1285,
+      "sha256": "cf01d53e5bd529054f836a4511129050d19e5ac4bf3b75245f3bbb96aac41dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\sections\\coronal-master-coelomic-envelope-oblique-thoracic.json",
+      "bytes": 1345,
+      "sha256": "5c67bc1b654c0a2ab079a77c8d7344cc69e0a7c6b0a5c83f05cca3c1d9c85989"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6\\canonical\\strict\\export\\diagnostics\\exact\\coronal-master-coelomic-envelope.json",
+      "bytes": 1285,
+      "sha256": "cf01d53e5bd529054f836a4511129050d19e5ac4bf3b75245f3bbb96aac41dea"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

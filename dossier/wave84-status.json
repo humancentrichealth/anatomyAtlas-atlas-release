@@ -1,0 +1,9 @@
+{
+  "job": "ATLAS-RELEASE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:release:master:x03-clinical-grade-human-anatomy-atlas-one-hundred-five-job-master-release-verification-envelope-skl2:r6",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Dedicated 105-job engineering master release index with source-registered whole adult male reference and three distinct signed reference compartments. The three upstream indexes and 101 non-index packages have exact outer five-file commitments inside both graph vaults and the native geometry.",
+  "openScope": "Clinical release remains held pending qualified review. The procedural reference has simplified somatic and regional geometry. The thoracic reference combines its regional envelope. Qualified F01 identities, F04 clinical applicability, longitudinal growth, material calibration, live visitor and device qualification, and empirical Wellfair outcome calibration remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave84\\atlas-release-master-envelope-r6"
+}
